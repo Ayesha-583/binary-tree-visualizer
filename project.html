@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Binary Tree Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🌳 Binary Tree Visualizer</h1>
+
+  <div class="container">
+
+    <div class="controls">
+      <input type="number" id="nodeValue" placeholder="Enter number">
+      <button onclick="insertNode()">Insert</button>
+
+      <input type="number" id="searchValue" placeholder="Search number">
+      <button onclick="searchNode()">Search</button>
+
+      <button onclick="inorder()">Inorder</button>
+      <button onclick="preorder()">Preorder</button>
+      <button onclick="postorder()">Postorder</button>
+    </div>
+
+    <canvas id="treeCanvas" width="1000" height="500"></canvas>
+
+    <div class="output">
+      <h3>Output:</h3>
+      <p id="result"></p>
+
+      <h3>Stats:</h3>
+      <p id="stats"></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
